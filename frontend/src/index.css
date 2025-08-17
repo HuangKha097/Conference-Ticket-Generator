@@ -1,0 +1,28 @@
+@import url("https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap");
+
+* {
+    box-sizing: border-box;
+}
+:root {
+    --primary-color: #f57464;
+}
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: "Inconsolata", monospace;
+    font-size: 1.6rem;
+    max-width: 100vw;
+    background-color: #feeadb;
+}
+
+.content {
+    padding: 0 23rem;
+}
+
+@media screen and (max-width: 768px) {
+    .content {
+        padding: 0rem 1rem;
+    }
+}
